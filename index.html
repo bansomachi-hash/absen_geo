@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Absen</title>
+</head>
+
+<body>
+    <!-- ganti src url dengan url form anda -->
+    <iframe id="gform"
+        src="https://docs.google.com/forms/d/e/1FAIpQLSdTH_nR9kG08Zgw0hRV_JIZjU9OpjeKnoX7tcGgiE95VYXnyg/viewform?embedded=true" 
+        width="640" height="857" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+
+    <script type="text/javascript">
+        var load = 0;
+        // sesuaikan id gform dengan id yang ada pada tag iframe di atas
+        document.getElementById('gform').onload = function () {
+            load++;
+            if (load > 1) {
+                // ganti url dibawah dengan url webapp anda
+                document.location = "https://script.google.com/macros/s/AKfycbxWu4dtRx7rhP-wo72NEziASe5s0SdG2kHDIvwmWxqFv6gmcnRLukg9j50VHeDacpos/exec";
+
+            }
+        }
+    </script>
+</body>
+
+</html>
